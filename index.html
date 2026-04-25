@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Promps | Tu Tienda de Prompts Premium</title>
+    <style>
+        /* Estilos CSS Globales */
+        :root {
+            --color-primary: #4F46E5; /* Morado vibrante */
+            --color-secondary: #1E293B; /* Azul oscuro/Gris carbón */
+            --color-background: #F7F9FC; /* Fondo claro */
+            --color-accent: #FFD700; /* Dorado para énfasis */
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-background);
+            color: var(--color-secondary);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ------------------ HEADER Y NAV ------------------ */
+        header {
+            background-color: #1E293B;
+            color: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: var(--color-accent);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--color-primary);
+        }
+
+        /* ------------------ HERO SECTION (Banner principal) ------------------ */
+        #hero {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        #hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+        }
+        #hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        .btn-cta {
+            background-color: var(--color-accent);
+            color: var(--color-secondary);
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: inline-block;
+        }
+        .btn-cta:hover {
+            background-color: #e6c200;
+        }
+
+        /* ------------------ SECCIÓN DE PRODUCTOS ------------------ */
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: var(--color-secondary);
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding-bottom: 50px;
+        }
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            background-color: #d1d5db; /* Placeholder para la imagen */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2em;
+            color: #6b7280;
+        }
+        .card-info {
+            padding: 20px;
+        }
+        .card-info h3 {
+            font-size: 1.5em;
+            margin-top: 0;
+            color: var(--color-primary);
+        }
+        .price {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: var(--color-accent);
+            margin: 10px 0;
+        }
+        .btn-buy {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        .btn-buy:hover {
+            background-color: #3730a3;
+        }
+
+        /* ------------------ FOOTER ------------------ */
+        footer {
+            background-color: var(--color-secondary);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+        footer p {
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+
+        /* Media Queries para que se vea bien en móviles */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            nav a {
+                margin: 0 10px;
+                display: inline-block;
+            }
+            #hero h1 {
+                font-size: 2.5em;
+            }
+            #hero p {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA (HEADER) -->
+    <header>
+        <div class="container">
+            <div class="logo">IA Promps</div>
+            <nav>
+                <a href="#prompts">Prompts</a>
+                <a href="#">Premium</a>
+                <a href="#">Tutoriales</a>
+                <a href="#">Iniciar Sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO (BANNER PRINCIPAL) -->
+    <section id="hero">
+        <div class="container">
+            <h1>Domina la IA con Nuestros Prompts</h1>
+            <p>Los mejores prompts para escribir, diseñar, programar y generar ideas, listos para copiar y pegar.</p>
+            <a href="#prompts" class="btn-cta">Ver Prompts de Prueba</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS -->
+    <div class="container">
+        <h2 class="section-title" id="prompts">🤖 Nuestros Prompts Premium</h2>
+
+        <div class="product-grid">
+
+            <!-- Producto 1: Marketing -->
+            <div class="product-card">
+                <img src="placeholder_marketing.jpg" alt="Marketing Prompt">
+                <div class="card-info">
+                    <h3>🧠 Prompts para Marketing y Redes Sociales</h3>
+                    <p>Genera ideas virales, descripciones y campañas enteras para cualquier plataforma.</p>
+                    <div class="price">$19.99</div>
+                    <!-- Aquí debe llevar el enlace de compra (futuro) -->
+                    <a href="#" class="btn-buy">Comprar Ahora</a>
+                </div>
+            </div>
+
+            <!-- Producto 2: Escritura Creativa -->
+            <div class="product-card">
+                <img src="placeholder_escritura.jpg" alt="Writing Prompt">
+                <div class="card-info">
+                    <h3>✍️ Prompts para Escritores y Contenido Largo</h3>
+                    <p>Supera el bloqueo creativo. Estructuras avanzadas para novelas, artículos y guiones.</p>
+                    <div class="price">$24.99</div>
+                    <a href="#" class="btn-buy">Comprar Ahora</a>
+                </div>
+            </div>
+
+            <!-- Producto 3: Programación/IT -->
+            <div class="product-card">
+                <img src="placeholder_codigo.jpg" alt="Coding Prompt">
+                <div class="card-info">
+                    <h3>💻 Prompts para Desarrollo de Software</h3>
+                    <p>Optimiza tu código, genera documentación y resuelve bugs complejos con IA.</p>
+                    <div class="price">$29.99</div>
+                    <a href="#" class="btn-buy">Comprar Ahora</a>
+                </div>
+            </div>
+
+            <!-- Producto 4: Negocios/Ideas -->
+            <div class="product-card">
+                <img src="placeholder_negocios.jpg" alt="Business Prompt">
+                <div class="card-info">
+                    <h3>🚀 Prompts para Ideas de Negocio</h3>
+                    <p>Crea planes de negocio, analiza nichos de mercado y desarrolla estrategias de crecimiento.</p>
+                    <div class="price">$14.99</div>
+                    <a href="#" class="btn-buy">Comprar Ahora</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 IA Promps. Todos los derechos reservados.</p>
+            <p>Diseño y desarrollo de prototipo por IA. | Contacto: info@iapromps.com</p>
+        </div>
+    </footer>
+
+</body>
+</html>
